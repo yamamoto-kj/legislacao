@@ -8,7 +8,7 @@ otimizado_para_ia: true
 ementa: "Uma linha por data, de 26/12/2026 a 31/12/2027: documento e página, regra ou rejeição, o que passa a ser exigido, modelos e se atinge o varejo que só revende; divergências entre os documentos e o que ainda não saiu"
 orgao: "Compilação própria, a partir dos portais da NF-e, do DF-e SVRS e da NFS-e, da RFB/CGIBS e do CONFAZ"
 fonte: "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY="
-versao_texto: "conferido em 26/12/2026; recusa parcial na entrega, em 27/12/2026"
+versao_texto: "conferido em 26/12/2026; recusa parcial na entrega, em 27/12/2026; Atos Conjuntos 28 e 29, em 02/01/2027"
 situacao: "vigente"
 aviso: "Confira a nota técnica ou o ato antes de usar. A página é a do PDF original."
 palavras_chave:
@@ -31,7 +31,7 @@ palavras_chave:
 
 # Calendário de prazos dos documentos fiscais eletrônicos até 31/12/2027
 
-**Última conferência nos portais: 26/12/2026.** Atualizar a cada ronda dos portais.
+**Última conferência nos portais: 02/01/2027** (NF-e, CT-e, MDF-e e NFS-e sem arquivo novo; abriram também as normas da Receita, o DOU e os diários do AP, de SP e do PA; não abriram o STF, o CGIBS nem os portais de MA, PI, BA, RN e CE). Atualizar a cada ronda dos portais.
 
 - **Entram:** notas técnicas e informes vigentes de NF-e (55), NFC-e (65), NFS-e, CT-e (57 e 67) e MDF-e (58); atos conjuntos RFB/CGIBS, ajustes SINIEF e convênios ICMS que mudam a emissão ou o conteúdo da nota.
 - **Ficam de fora:** normas estaduais e municipais (salvo o prazo do [desconhecimento da operação](#desconhecimento-da-operação-prazo-por-estado) e a [antecipação do ICMS em Sergipe](#antecipação-do-icms-na-entrada-sergipe)), DeRE, escriturações, recolhimento (salvo o [vencimento do ICMS em 2027](#vencimento-do-icms-em-2027-por-estado)) e o que já estava em produção em 26/12/2026. Exceção: o inventário do estoque para o crédito presumido da CBS, porque a data é única.
@@ -43,13 +43,13 @@ palavras_chave:
 
 | Dia | O que muda | Modelos |
 |---|---|---|
-| **31/12/2026** | Último dia para corrigir as inconsistências que o fisco comunicou em 2026 (programa de conformidade); prorrogação até 28/02/2027 prometida, ainda sem ato | todos |
 | **31/12/2026** | Inventário do estoque para o crédito presumido da CBS: feito só nesta data, uma única vez. Não atinge toda empresa (ver o calendário completo) | nenhum: Livro de Inventário |
 | **31/12/2026** | Último dia para a empresa registrar, para 2027, a opção de equiparar a transferência entre lojas a uma venda tributada, ou para sair dela; sem registro, fica como está | NF-e |
 | **01/01/2027** | Perda de estoque, recusa na entrega e redução de valor só pelos procedimentos do Ajuste SINIEF 49/2025 | NF-e |
-| **01/01/2027** | Alíquotas reais no destaque, pelo comunicado de 24/12: CBS 10,4% e IBS 0,1% (0,05% + 0,05%) | NF-e, NFC-e |
+| **01/01/2027** | Alíquotas reais no destaque, pelo comunicado de 24/12 e pelo [Ato Conjunto 29][ac29]: CBS 10,4% e IBS 0,1% (0,05% + 0,05%). É destaque de teste, sem cobrança até 28/02, e a produção aceita também as alíquotas de 2026 ([NT 2025.002 v1.62][n25], p. 7) | NF-e, NFC-e |
 | **até 04/01/2027** | Tabela de classificação tributária (cClassTrib) atualizada | NF-e, NFC-e, CT-e e demais |
 | **até 01/2027, sem dia** | DANFE novo, com o bloco "Total do IBS/CBS/IS" e as alíquotas por item | NF-e |
+| **28/02/2027** | Último dia para corrigir as inconsistências comunicadas pela administração tributária (programa de conformidade); prazo fixado pelo [Ato Conjunto 28][ac28], de 29/12/2026 | todos |
 | **01/03/2027** | Começa a cobrança de CBS, IBS e Imposto Seletivo; acabam as alíquotas de 2026; o Simples sem regime regular passa a destacar | NF-e, NFC-e |
 | **15/03/2027** | NF-e de produto sujeito ao Imposto Seletivo é recusada sem o grupo dele, também na revenda (rej. 1013) | NF-e |
 | **22/03/2027** | Regras novas para devolução, perda de estoque e redução de alíquota | NF-e; algumas na NFC-e |
@@ -66,11 +66,10 @@ palavras_chave:
 | Dia | Fase | Documento | Regra ou rejeição | O que passa a ser exigido | Modelos | Varejo que só revende |
 |---|---|---|---|---|---|---|
 | 28/12/2026 | teste (até) | [IT DFe 2027.001 v1.00][itdfe], p. 3 | tabela cClass | Códigos de item de ajuste técnico | NF3e, NFCom, NFAg, NFGas | Não |
-| 31/12/2026 | fim | [Ato Conjunto 5/2026][ac5], art. 2º, § 1º, III | programa de conformidade | Último dia para corrigir as inconsistências comunicadas pelo fisco em 2026. Prorrogação até 28/02/2027 prometida, ainda sem ato | todos | Sim |
 | **31/12/2026** | **data única** | [Decreto 12.955/2026][d12955], arts. 605 a 610; [Decreto 13.194/2026][d13194]; [LC 214/2025][lc214], art. 381 | inventário do estoque de abertura | Fazer o inventário "exclusivamente em 31 de dezembro de 2026", só dos bens próprios, com nota fiscal idônea. Só dão crédito os bens novos, comprados de pessoa jurídica no País ou importados, para revenda, produção ou prestação de serviço; ficam de fora os comprados com alíquota zero, isenção, suspensão ou não incidência, os de uso e consumo pessoal, o imobilizado e os imóveis (art. 607, caput e § 1º). Separar o nacional do importado, valorar pelo custo de aquisição e registrar no Livro de Inventário, por item: quantidade, valor unitário, classificação fiscal e descrição. Guardar a memória de cálculo por item por cinco anos, a contar do primeiro período de uso do crédito | nenhum | Em parte: só no regime regular da CBS e só com estoque nos casos do art. 605 (empresa no regime cumulativo de PIS/Cofins em 31/12/2026; bens com substituição tributária ou monofásicos na compra; vedação parcial de crédito) |
 | 31/12/2026 | limite | [Convênio ICMS 109/2024][cv109], cláusula sexta, § 2º, I e III | opção do contribuinte | Registrar, no livro de ocorrências de todos os estabelecimentos do titular, a opção de equiparar a transferência de mercadoria a uma operação tributada, ou a opção diversa. Vale de janeiro a dezembro de 2027, sem volta no ano. Sem novo registro, a opção já feita se renova sozinha | NF-e | Em parte: só empresa com mais de um estabelecimento |
 | 01/01/2027 | obrigatório | [Ajuste SINIEF 49/2025][aj49], cláusula 5ª-A | nota de débito 07 e 09; nota de crédito 03, 04 e 06 | Perda de estoque, redução de valor ou quantidade, recusa e destinatário não localizado: emitir pelos tipos de nota do ajuste. Vale também para o recebimento antecipado na venda para entrega futura (débito 06) | NF-e | **Sim** |
-| 01/01/2027 | orientação | [Comunicado RFB/CGIBS de 24/12/2026][com], seção A | alíquotas | Destacar as alíquotas reais: CBS 10,4% e IBS 0,1%, com os redutores. Simples sem regime regular não destaca até 28/02 | todos | **Sim** |
+| 01/01/2027 | orientação | [Comunicado RFB/CGIBS de 24/12/2026][com], seção A; [Ato Conjunto 29/2026][ac29], arts. 3º, § 1º, e 4º | alíquotas | Destacar as alíquotas reais: CBS 10,4% e IBS 0,1%, com os redutores. Simples sem regime regular não destaca até 28/02 | todos | **Sim** |
 | 01/01/2027 | produção | [IT 2026.002 v2.00][it2], p. 3 e 4 | tabela | Alíquota da CBS de 2027: 10,4% | NF-e, NFC-e, CT-e e demais | **Sim** |
 | 01/01/2027 | produção | [IT 2026.005 v1.00][it5], p. 3 | tabela | Redutor da CBS nas compras governamentais | NF-e, CT-e e demais | Em parte: só venda a governo |
 | 01/01/2027 | produção | [NT CT-e 2027.001 v1.00][ct1], p. 3 | rej. 365 | CT-e aceita as alíquotas de 2026 e de 2027; o vTotDFe segue sem IBS e CBS | CT-e, CT-e OS | Não: atinge quem emite CT-e |
@@ -97,6 +96,7 @@ palavras_chave:
 | 02/02/2027 | produção | [NT 2026.013 v1.00][n13], p. 3 | campos UB01 a UB11f | A SEFAZ passa a aceitar os campos do Imposto Seletivo; cobrança só em 01/03 | NF-e, NFC-e | Em parte: quem vende produto da tabela |
 | 08/02/2027 | teste | [NT CT-e 2027.001 v1.00][ct1], p. 3 | rej. 1113 a 1119 | Valor final da prestação e dos componentes; um CT-e por complemento | CT-e, CT-e OS | Não |
 | 22/02/2027 | teste | [NT 2025.002 v1.62][n25], p. 7 | regras de 22/03 | O mesmo de 22/03 | NF-e, NFC-e | **Sim** |
+| 28/02/2027 | fim | [Ato Conjunto 28/2026][ac28], art. 2º; [Ato Conjunto 5/2026][ac5], art. 2º, § 1º, III | programa de conformidade | Último dia para corrigir as inconsistências comunicadas pela administração tributária (o prazo era 31/12/2026). O art. 1º do Ato 28 aplica o programa a janeiro e fevereiro de 2027, enquanto durarem os efeitos da decisão do STF que homologou o acordo; o art. 2º, que fixa este prazo, não traz essa condição | todos | Sim |
 | 28/02/2027 | fim | [NT 2025.002 v1.62][n25], p. 7 | alíquotas | Último dia das alíquotas de 2026 (CBS 0,9; IBS 0,1 e 0,0) e do IBS e da CBS fora do valor a pagar | NF-e, NFC-e | **Sim** |
 | 28/02/2027 | fim | [NT CT-e 2027.001 v1.00][ct1], p. 3 e 7 | rej. 365 | Último dia, até 23h59, das alíquotas de 2026 e do vTotDFe sem IBS e CBS | CT-e, CT-e OS | Não |
 | 01/03/2027 | cobrança | [Comunicado RFB/CGIBS de 24/12/2026][com], itens 1 a 3 | acordo homologado no STF | Começam a CBS, o IBS e o Imposto Seletivo; o destaque deixa de ser teste e o do Imposto Seletivo passa a ser obrigatório | todos | **Sim** |
@@ -326,7 +326,7 @@ Em 2027, 20/12 é segunda-feira.
 | Comparação do CEST com o cadastro de GTIN (9I03-30) | [NT 2021.003 v1.50][n21], p. 4 e 12 | Sem data |
 | Tag do tipo de regime de IBS e CBS no DANFE | [NT 2026.010 v1.10][n10], p. 5 | "A ser publicada em NT futura" |
 | Cronograma das NT 007, 009 e 011 da NFS-e | [NT 007][ns7], p. 8; [NT 009][ns9], p. 3; [NT 011][ns11], p. 4 | A publicar no portal da NFS-e |
-| Prorrogação do programa de conformidade até 28/02/2027 e ajustes dos atos ao acordo | [Comunicado de 24/12/2026][com], itens 4 e 5 | "Nos próximos dias" |
+| Ajustes dos atos ao acordo | [Comunicado de 24/12/2026][com], item 5 | Saíram no DOU de 29/12/2026, lidos em 02/01/2027, os Atos Conjuntos [28][ac28] (conformidade) e [29][ac29] (alíquotas de 2027). O 29 fala em fatos geradores de 01/01 a 31/12/2027 e não cita o acordo que leva a cobrança a 01/03. Nenhum outro ajuste foi encontrado até 02/01/2027 |
 | Referendo do acordo pelo Plenário do STF | [ADIs 8.053 e 8.071][stf]; andamentos no portal do STF: [8.053](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7761308) e [8.071](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7773512) | Sem data. O ministro Flávio Dino pediu destaque em 21/12/2026, com três votos a favor (Dias Toffoli, Luiz Fux e André Mendonça), e o caso vai ao Plenário presencial. Em 26/12 não estava em pauta. A homologação continua valendo; se não for confirmada, as datas de 01/03/2027 podem mudar |
 
 ## Como manter
@@ -342,6 +342,8 @@ Em 2027, 20/12 é segunda-feira.
 [ac9]: ../../03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-12-01_ato-conjunto-rfb-cgibs-no-9-de-1o-de-dezembro-de-2026.md
 [ac12]: ../../03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-12-09_ato-conjunto-rfb-cgibs-no-12-de-9-de-dezembro-de-2026.md
 [ac27]: ../../03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-12-22_ato-conjunto-rfb-cgibs-no-27-de-22-de-dezembro-de-2026.md
+[ac28]: ../../03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-12-29_ato-conjunto-rfb-cgibs-no-28-de-29-de-dezembro-de-2026.md
+[ac29]: ../../03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-12-29_ato-conjunto-rfb-cgibs-no-29-de-29-de-dezembro-de-2026.md
 [at9]: ../../03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-10-20_ato-tecnico-conjunto-9-2026-10-20.md
 [aj38]: ../../06_CONFAZ/01_AJUSTES_SINIEF/2025-12-05_ajuste-sinief-38-2025-12-05.md
 [aj39]: ../../06_CONFAZ/01_AJUSTES_SINIEF/2026-09-04_ajuste-sinief-39-2026-09-04.md
