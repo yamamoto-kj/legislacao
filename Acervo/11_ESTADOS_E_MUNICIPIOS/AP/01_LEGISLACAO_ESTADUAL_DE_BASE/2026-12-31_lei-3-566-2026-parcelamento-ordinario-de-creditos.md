@@ -31,9 +31,7 @@ Faço saber que a Assembleia Legislativa do Estado do Amapá aprovou e eu, nos t
 
 CAPÍTULO I DISPOSIÇÕES GERAIS
 
-Art. 1º Esta Lei institui o parcelamento ordinário de créditos tributários e não tributários no âmbito do Estado do Amapá, observado, em relação ao Imposto sobre Operações Relativas à Circulação de Mercadorias e
-
-sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, o disposto no Convênio ICMS nº 169, de 23 de novembro de 2017, e nas demais normas gerais de direito tributário aplicáveis.
+Art. 1º Esta Lei institui o parcelamento ordinário de créditos tributários e não tributários no âmbito do Estado do Amapá, observado, em relação ao Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, o disposto no Convênio ICMS nº 169, de 23 de novembro de 2017, e nas demais normas gerais de direito tributário aplicáveis.
 
 § 1º O parcelamento de que trata esta Lei constitui instrumento ordinário e permanente de regularização fiscal, cobrança administrativa e recuperação de créditos públicos, sem prejuízo da cobrança judicial, quando cabível.
 
@@ -53,7 +51,7 @@ Art. 3º O parcelamento será concedido a pedido do sujeito passivo ou responsá
 
 § 1º A adesão ao parcelamento implica reconhecimento dos débitos nele incluídos, para todos os fins legais.
 
-§ 2º O pedido de parcelamento importa confissão irretratável e irrevogável do débito, judicial e ex- trajudicialmente, sem implicar transação ou novação.
+§ 2º O pedido de parcelamento importa confissão irretratável e irrevogável do débito, judicial e extrajudicialmente, sem implicar transação ou novação.
 
 § 3º A adesão ao parcelamento não confere ao sujeito passivo qualquer direito à restituição, compensação, aproveitamento ou repetição de importâncias anteriormente pagas, relativamente aos débitos incluídos no parcelamento.
 
@@ -64,6 +62,14 @@ Art. 4º O pedido de parcelamento importa, em relação aos débitos nele inclu�
 I - confissão irretratável e irrevogável do débito, judicial e extrajudicialmente;
 
 II - reconhecimento da certeza, liquidez e exigibilidade do crédito;
+
+III - renúncia ao direito de defesa na esfera administrativa;
+
+IV - desistência de impugnações, defesas, reclamações, recursos e demais manifestações contenciosas apresentadas no âmbito administrativo;
+
+V - encerramento da fase contenciosa administrativa, quando existente, relativamente aos débitos incluídos;
+
+VI - aceitação plena e irretratável das condições previstas nesta Lei e em regulamento.
 
 Art. 5º Quando os créditos incluídos no parcelamento forem objeto de discussão judicial, a adesão ficará condicionada à desistência das respectivas ações judiciais, embargos à execução fiscal ou demais medidas judiciais relacionadas aos débitos incluídos.
 
@@ -137,13 +143,13 @@ Art. 12. O pedido de parcelamento será examinado:
 
 I - pela Secretaria de Estado da Fazenda ou pelo órgão de origem competente, conforme o caso, relativamente aos créditos tributários e não tributários em fase de cobrança administrativa, não inscritos em dívida ativa;
 
-II - pela Procuradoria-Geral do Estado, por meio da Procuradoria Tributária, relativamente aos créditos tributários e não tributários inscritos em dívida ativa,
+II - pela Procuradoria-Geral do Estado, por meio da Procuradoria Tributária, relativamente aos créditos tributários e não tributários inscritos em dívida ativa, ajuizados ou não.
 
 Art. 13. Compete:
 
 I - à autoridade competente da Secretaria de Estado da Fazenda ou do órgão de origem, conforme o caso, apreciar e decidir sobre o pedido de parcelamento dos créditos tributários e não tributários não inscritos em dívida ativa;
 
-II - exclusivamente à autoridade competente da Pro- curadoria-Geral do Estado, por meio da Procuradoria Tributária, apreciar e decidir sobre o pedido de parcelamento dos créditos tributários e não tributários inscritos em dívida ativa, ajuizados ou não.
+II - exclusivamente à autoridade competente da Procuradoria-Geral do Estado, por meio da Procuradoria Tributária, apreciar e decidir sobre o pedido de parcelamento dos créditos tributários e não tributários inscritos em dívida ativa, ajuizados ou não.
 
 Art. 14. Serão reunidos em um único processo os vários créditos que forem objeto de um mesmo acordo de parcelamento, ressalvada a necessidade de segregação dos créditos em cobrança administrativa e dos créditos inscritos em dívida ativa.
 
@@ -155,9 +161,7 @@ II - em cobrança administrativa.
 
 Art. 15. Cada estabelecimento de um mesmo titular será considerado autônomo para fins de parcelamento, nos termos da legislação tributária aplicável.
 
-CAPÍTULO V DA EFETIVAÇÃO, DA DENÚNCIA E DO
-
-REPARCELAMENTO
+CAPÍTULO V DA EFETIVAÇÃO, DA DENÚNCIA E DO REPARCELAMENTO
 
 Art. 16. O parcelamento considera-se:
 
@@ -177,9 +181,7 @@ c) quando verificada falsidade de informações, simulação, fraude ou descumpr
 
 § 3º A denúncia do parcelamento não afasta a confissão do débito nem os efeitos jurídicos produzidos pela adesão.
 
-Art. 17. Parcelamentos em curso ou denunciados poderão ser alterados para inclusão de novos débitos, nas condições estabelecidas nesta Lei, mediante
-
-procedimento de reparcelamento.
+Art. 17. Parcelamentos em curso ou denunciados poderão ser alterados para inclusão de novos débitos, nas condições estabelecidas nesta Lei, mediante procedimento de reparcelamento.
 
 § 1º O deferimento do pedido de reparcelamento fica condicionado ao recolhimento inicial de valor correspondente a:
 
@@ -191,9 +193,7 @@ II - 20% (vinte por cento) do total dos débitos consolidados, caso haja débito
 
 § 3º A concessão de parcelamento ou reparcelamento de crédito inscrito em dívida ativa sujeitar-se-á à autorização da Procuradoria-Geral do Estado, após regularização dos honorários sucumbenciais devidos, na forma da legislação aplicável.
 
-CAPÍTULO VI DA COBRANÇA ADMINISTRATIVA E DA EXECUÇÃO
-
-FISCAL
+CAPÍTULO VI DA COBRANÇA ADMINISTRATIVA E DA EXECUÇÃO FISCAL
 
 Art. 18. O parcelamento previsto nesta Lei poderá ser utilizado como instrumento de cobrança administrativa, regularização fiscal e solução administrativa prévia ao ajuizamento de execução fiscal, sem prejuízo de outras medidas de cobrança admitidas na legislação.
 
