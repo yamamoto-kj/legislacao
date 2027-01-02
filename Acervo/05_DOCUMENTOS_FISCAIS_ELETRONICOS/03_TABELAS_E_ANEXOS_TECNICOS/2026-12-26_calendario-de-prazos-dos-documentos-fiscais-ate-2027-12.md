@@ -8,7 +8,7 @@ otimizado_para_ia: true
 ementa: "Uma linha por data, de 26/12/2026 a 31/12/2027: documento e página, regra ou rejeição, o que passa a ser exigido, modelos e se atinge o varejo que só revende; divergências entre os documentos e o que ainda não saiu"
 orgao: "Compilação própria, a partir dos portais da NF-e, do DF-e SVRS e da NFS-e, da RFB/CGIBS e do CONFAZ"
 fonte: "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY="
-versao_texto: "conferido em 26/12/2026; recusa parcial na entrega, em 27/12/2026; Atos Conjuntos 28 e 29, em 02/01/2027"
+versao_texto: "conferido em 26/12/2026; recusa parcial na entrega, em 27/12/2026; Atos Conjuntos 28, 29, 30 e 31, em 02/01/2027"
 situacao: "vigente"
 aviso: "Confira a nota técnica ou o ato antes de usar. A página é a do PDF original."
 palavras_chave:
@@ -74,6 +74,7 @@ palavras_chave:
 | 01/01/2027 | produção | [IT 2026.005 v1.00][it5], p. 3 | tabela | Redutor da CBS nas compras governamentais | NF-e, CT-e e demais | Em parte: só venda a governo |
 | 01/01/2027 | produção | [NT CT-e 2027.001 v1.00][ct1], p. 3 | rej. 365 | CT-e aceita as alíquotas de 2026 e de 2027; o vTotDFe segue sem IBS e CBS | CT-e, CT-e OS | Não: atinge quem emite CT-e |
 | 01/01/2027 | obrigatório | [Ato Conjunto 4/2026][ac4], art. 1º, § 2º | obrigação de emitir | NF-e com IBS e CBS nos combustíveis de tributação monofásica | NF-e | Não |
+| 01/01/2027 | obrigatório | [Ato Conjunto 31/2026](../../03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-12-30_ato-conjunto-rfb-cgibs-no-31-de-30-de-dezembro-de-2026.md), arts. 6º, 7º e 10 | grupo de informações de combustíveis | Combustível líquido vendido por litro. Na incidência única e na retenção do art. 265, a nota traz o volume a 20 °C, como quantidade e base de cálculo, e o volume observado, a temperatura observada e a massa específica a 20 °C. Nas operações seguintes, a distribuidora e o TRR que vendem à temperatura ambiente informam também o volume convertido a 20 °C; no posto, a conversão usa o fator do estado, sempre que for exigido informar o IBS e a CBS recolhidos antes | documento fiscal eletrônico da operação | Não: só quem vende combustível |
 | 01/01/2027 | obrigatório | [Ato Conjunto 4/2026][ac4], art. 1º, XIV e § 3º | obrigação de emitir | Duimp, e a NF-e com IBS e CBS na importação de bens | Duimp, NF-e | Não |
 | 01/01/2027 | obrigatório | [Ato Conjunto 7/2026][ac7], art. 1º | obrigação de emitir | NFS-e nos demais serviços (alínea "h"); NFGas e NFAg | NFS-e, NFGas, NFAg | Em parte: só se prestar serviço |
 | 01/01/2027 | produção | [Guia do Emissor Nacional da NFS-e 1.5][guia], p. 22 | validação do sistema | A falta de IBS e CBS passa a ser validada; até 31/12/2026 não rejeita | NFS-e | Em parte: só se prestar serviço |
@@ -99,6 +100,7 @@ palavras_chave:
 | 28/02/2027 | fim | [Ato Conjunto 28/2026][ac28], art. 2º; [Ato Conjunto 5/2026][ac5], art. 2º, § 1º, III | programa de conformidade | Último dia para corrigir as inconsistências comunicadas pela administração tributária (o prazo era 31/12/2026). O art. 1º do Ato 28 aplica o programa a janeiro e fevereiro de 2027, enquanto durarem os efeitos da decisão do STF que homologou o acordo; o art. 2º, que fixa este prazo, não traz essa condição | todos | Sim |
 | 28/02/2027 | fim | [NT 2025.002 v1.62][n25], p. 7 | alíquotas | Último dia das alíquotas de 2026 (CBS 0,9; IBS 0,1 e 0,0) e do IBS e da CBS fora do valor a pagar | NF-e, NFC-e | **Sim** |
 | 28/02/2027 | fim | [NT CT-e 2027.001 v1.00][ct1], p. 3 e 7 | rej. 365 | Último dia, até 23h59, das alíquotas de 2026 e do vTotDFe sem IBS e CBS | CT-e, CT-e OS | Não |
+| 01/03/2027 | obrigatório | [Ato Conjunto 30/2026](../../03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-12-30_ato-conjunto-rfb-cgibs-no-30-de-30-de-dezembro-de-2026.md), art. 6º | inscrição no CNPJ | Pessoa física contribuinte ou responsável por CBS e IBS passa a ter de se inscrever no CNPJ | nenhum: cadastro | Não: atinge a pessoa física contribuinte |
 | 01/03/2027 | cobrança | [Comunicado RFB/CGIBS de 24/12/2026][com], itens 1 a 3 | acordo homologado no STF | Começam a CBS, o IBS e o Imposto Seletivo; o destaque deixa de ser teste e o do Imposto Seletivo passa a ser obrigatório | todos | **Sim** |
 | 01/03/2027 | produção | [NT 2025.002 v1.62][n25], p. 7, 72 e 75 | alíquotas; RV UB95a-20 (rej. 1246) e UB100-10 (rej. 1258) | Só as alíquotas de 2027; CBS monofásica por unidade de medida | NF-e, NFC-e | **Sim** nas alíquotas; não na monofásica |
 | 01/03/2027 | obrigatório | [Ato Conjunto 27/2026][ac27], art. 1º (§ 1º do Ato 4) | obrigação de emitir | Simples Nacional sem regime regular passa a emitir com IBS e CBS | todos | **Sim**, se for do Simples |
@@ -224,6 +226,7 @@ Imposto que a loja de Sergipe paga sobre a mercadoria comprada de outro estado. 
 | --- | --- | --- | --- |
 | **30/12/2026** | CE | Refis 2026 (Lei 19.915, de 28/10/2026): pagamento à vista ou 1ª parcela. **Prorrogação não conferida** (Diário Oficial do Ceará recusou a conexão em 29/12) | [SEFAZ-CE, Refis 2026](https://www.ce.gov.br/sefaz/refis-2026/), lida em 29/12/2026 |
 | 01/01/2027 | RN | Novos valores de pauta (PMPF) da substituição tributária de cerveja, chope, refrigerante, isotônico e energético | Ato Homologatório 03/2026-GS/SEFAZ, de 22/12/2026, [Diário Oficial do RN 16.304, de 24/12/2026](https://sigdoe.diariooficial.rn.gov.br/api/public/edicoes/16.304/pdf) |
+| 01/02/2027 | SP | Novos valores da base da substituição tributária de cerveja, chope, refrigerantes e outras bebidas, até 30/06/2027 | [Portaria SRE 63](../../11_ESTADOS_E_MUNICIPIOS/SP/01_LEGISLACAO_ESTADUAL_DE_BASE/2026-12-29_portaria-sre-63-2026-base-da-st-de-bebidas.md), de 29/12/2026 |
 
 ## Prazos de pessoal
 
@@ -326,7 +329,7 @@ Em 2027, 20/12 é segunda-feira.
 | Comparação do CEST com o cadastro de GTIN (9I03-30) | [NT 2021.003 v1.50][n21], p. 4 e 12 | Sem data |
 | Tag do tipo de regime de IBS e CBS no DANFE | [NT 2026.010 v1.10][n10], p. 5 | "A ser publicada em NT futura" |
 | Cronograma das NT 007, 009 e 011 da NFS-e | [NT 007][ns7], p. 8; [NT 009][ns9], p. 3; [NT 011][ns11], p. 4 | A publicar no portal da NFS-e |
-| Ajustes dos atos ao acordo | [Comunicado de 24/12/2026][com], item 5 | Saíram no DOU de 29/12/2026, lidos em 02/01/2027, os Atos Conjuntos [28][ac28] (conformidade) e [29][ac29] (alíquotas de 2027). O 29 fala em fatos geradores de 01/01 a 31/12/2027 e não cita o acordo que leva a cobrança a 01/03. Nenhum outro ajuste foi encontrado até 02/01/2027 |
+| Ajustes dos atos ao acordo | [Comunicado de 24/12/2026][com], item 5 | Saíram no DOU de 29/12/2026, lidos em 02/01/2027, os Atos Conjuntos [28][ac28] (conformidade) e [29][ac29] (alíquotas de 2027). O 29 fala em fatos geradores de 01/01 a 31/12/2027 e não cita o acordo que leva a cobrança a 01/03. O [Ato 30](../../03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-12-30_ato-conjunto-rfb-cgibs-no-30-de-30-de-dezembro-de-2026.md), de 30/12, troca 31/12/2026 e 01/01/2027 por 28/02 e 01/03/2027 nos Atos Conjuntos 11, 21, 22 e 23 e nos arts. 465 do Decreto 12.955 e 466 da Resolução CGIBS 6. Ficam de fora o art. 8º, I, "a", e o § 1º do Ato 11 (art. 3º): o valor venal do IPTU continua o de 01/01/2027. Os marcos das obrigações acessórias não mudam (art. 5º), salvo a inscrição da pessoa física no CNPJ, que passa a 01/03/2027 (art. 6º). Vale enquanto durarem os efeitos da homologação (art. 8º) |
 | Referendo do acordo pelo Plenário do STF | [ADIs 8.053 e 8.071][stf]; andamentos no portal do STF: [8.053](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7761308) e [8.071](https://portal.stf.jus.br/processos/detalhe.asp?incidente=7773512) | Sem data. O ministro Flávio Dino pediu destaque em 21/12/2026, com três votos a favor (Dias Toffoli, Luiz Fux e André Mendonça), e o caso vai ao Plenário presencial. Em 26/12 não estava em pauta. A homologação continua valendo; se não for confirmada, as datas de 01/03/2027 podem mudar |
 
 ## Como manter

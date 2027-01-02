@@ -23,11 +23,11 @@ Este repositório reúne a legislação tributária, inclusive a da reforma, e o
 
 ## Calendário da Reforma Tributária (IBS, CBS e Imposto Seletivo)
 
-Posição em **24/12/2026**, mais os Atos Conjuntos 28 e 29, de 29/12/2026, com base no acervo deste repositório. Antes de usar um prazo, confira o texto oficial.
+Posição em **24/12/2026**, mais os Atos Conjuntos 28 e 29, de 29/12/2026, e 30, de 30/12/2026, com base no acervo deste repositório. Antes de usar um prazo, confira o texto oficial.
 
 **Fontes (siglas):** EC = EC 132/2023 · EC143 = EC 143/2026 · LC = LC 214/2025 (compilada) · LC227, LC235, LC239, LC242 · Lei 15.588 = Lei 15.588/2026 (Imposto Seletivo de 2027) · RCBS = Decreto 12.955/2026 · RIBS = Res. CGIBS 6/2026 · AC = Ato Conjunto RFB/CGIBS · CGIBS = resoluções do Comitê Gestor · CGSN = resoluções do Simples Nacional · NT = nota técnica de documento fiscal · MP = MP 1.399/2026
 
-> **Adiamento para 01/03/2027 (STF, 21/12/2026).** O ministro Dias Toffoli homologou o acordo que leva de 01/01 para 01/03/2027 o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo, em data "única e improrrogável". A decisão já produz efeito ([íntegra](Acervo/01_CONSTITUICAO_CTN_E_REFORMA/2026-12-21_stf-adi-8053-e-8071-homologa-acordo-adiamento-01-03-2027.md)). Falta o referendo: a sessão virtual começou em 21/12, mas o ministro Flávio Dino pediu destaque no mesmo dia, e o caso vai ao Plenário presencial, ainda sem data em 27/12. Em janeiro e fevereiro de 2027 vale o regime em vigor em 31/12/2026: PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS, com os testes de CBS e IBS. Em 24/12, a Receita e o CGIBS publicaram um comunicado conjunto ([íntegra](Acervo/12_MATERIAL_DE_APOIO_OFICIAL/01_UNIAO_RFB_E_MINISTERIO_DA_FAZENDA/2026-12-24_comunicado-conjunto-rfb-cgibs-adiamento.md)): o cronograma dos documentos fiscais continua valendo, com o destaque só como teste até 28/02; **desde 01/01/2027 o destaque usa as alíquotas reais, CBS de 10,4% e IBS de 0,1%**; o Imposto Seletivo só se destaca a partir de 01/03. O comunicado promete ajustar os atos e as normas técnicas "nos próximos dias". Em 29/12 saíram dois atos: o [AC 28](Acervo/03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-12-29_ato-conjunto-rfb-cgibs-no-28-de-29-de-dezembro-de-2026.md) leva o programa de conformidade a janeiro e fevereiro de 2027 e fixa em 28/02/2027 o prazo para corrigir as inconsistências; o [AC 29](Acervo/03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-12-29_ato-conjunto-rfb-cgibs-no-29-de-29-de-dezembro-de-2026.md) confirma, para os fatos geradores de 2027, a CBS de 10,4% e o IBS de 0,1%. As datas de 2027 abaixo são as de **antes** do acordo, salvo onde se diz o contrário.
+> **Adiamento para 01/03/2027 (STF, 21/12/2026).** O ministro Dias Toffoli homologou o acordo que leva de 01/01 para 01/03/2027 o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo, em data "única e improrrogável". A decisão já produz efeito ([íntegra](Acervo/01_CONSTITUICAO_CTN_E_REFORMA/2026-12-21_stf-adi-8053-e-8071-homologa-acordo-adiamento-01-03-2027.md)). Falta o referendo: a sessão virtual começou em 21/12, mas o ministro Flávio Dino pediu destaque no mesmo dia, e o caso vai ao Plenário presencial, ainda sem data em 27/12. Em janeiro e fevereiro de 2027 vale o regime em vigor em 31/12/2026: PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS, com os testes de CBS e IBS. Em 24/12, a Receita e o CGIBS publicaram um comunicado conjunto ([íntegra](Acervo/12_MATERIAL_DE_APOIO_OFICIAL/01_UNIAO_RFB_E_MINISTERIO_DA_FAZENDA/2026-12-24_comunicado-conjunto-rfb-cgibs-adiamento.md)): o cronograma dos documentos fiscais continua valendo, com o destaque só como teste até 28/02; **desde 01/01/2027 o destaque usa as alíquotas reais, CBS de 10,4% e IBS de 0,1%**; o Imposto Seletivo só se destaca a partir de 01/03. O comunicado promete ajustar os atos e as normas técnicas "nos próximos dias". Em 29/12 saíram dois atos: o [AC 28](Acervo/03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-12-29_ato-conjunto-rfb-cgibs-no-28-de-29-de-dezembro-de-2026.md) leva o programa de conformidade a janeiro e fevereiro de 2027 e fixa em 28/02/2027 o prazo para corrigir as inconsistências; o [AC 29](Acervo/03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-12-29_ato-conjunto-rfb-cgibs-no-29-de-29-de-dezembro-de-2026.md) confirma, para os fatos geradores de 2027, a CBS de 10,4% e o IBS de 0,1%. Em 30/12, o [AC 30](Acervo/03_COMITE_GESTOR_DO_IBS/03_ATOS_CONJUNTOS_E_ATOS_TECNICOS_CONJUNTOS_RFB_CGIBS/2026-12-30_ato-conjunto-rfb-cgibs-no-30-de-30-de-dezembro-de-2026.md) ajustou datas ao acordo, enquanto durarem os efeitos da homologação: 31/12/2026 e 01/01/2027 passam a 28/02 e 01/03/2027 nos AC 11 (com exceção), 21, 22 e 23 e na regra do saldo a recuperar (RCBS art. 465; RIBS art. 466); o CNPJ da pessoa física contribuinte ou responsável passa a 01/03/2027; as demais datas das obrigações acessórias ficam como estão. As datas de 2027 abaixo são as de **antes** do acordo, salvo onde se diz o contrário.
 
 ### Vence agora
 
@@ -40,12 +40,12 @@ Posição em **24/12/2026**, mais os Atos Conjuntos 28 e 29, de 29/12/2026, com 
 | 20/12/2026 (já passou) | Simples: confirmar no PGDAS-D as receitas de dez/2025 a nov/2026 | CGSN 190 e 196 |
 | 20/12 a 20/01 | Suspensão anual dos prazos do processo administrativo federal (inclui CBS) | LC227 art. 173 |
 | **31/12/2026** | **Inventário do estoque de abertura** (crédito presumido de CBS) | RCBS arts. 606 e 608 |
-| **31/12/2026** | Saldo a recuperar de CBS/IBS existente nesta data é desconsiderado | RCBS art. 465; RIBS art. 466 |
 | 31/12/2026 | Último dia de fatos geradores de PIS/Cofins no texto do regulamento. Pela decisão do STF, passa a 28/02/2027 | RCBS art. 616; STF |
-| 31/12/2026 | Imóveis: data-base do redutor de ajuste; fim do prazo do CIB para Estados e demais Municípios | RCBS arts. 375 e 386 |
+| 31/12/2026 | Imóveis: data-base do redutor de ajuste (na estimativa de valor de mercado do AC 11, a data-base passa a 28/02/2027); fim do prazo do CIB para Estados e demais Municípios | RCBS arts. 375 e 386; AC 11, art. 6º; AC 30, art. 2º, I |
 | **01/01/2027** | **Destaque de CBS e IBS com as alíquotas reais (10,4% e 0,1%)**, como teste e sem recolhimento até 28/02; o Simples sem regime regular não precisa destacar | comunicado de 24/12; AC 29, arts. 3º, § 1º, e 4º; IT 2026.002 v2.00 |
 | 01/01/2027 | ICMS-ST: nas vendas de São Paulo para Alagoas e Mato Grosso do Sul, sai do acordo o CEST 21.051.01 (partes de fogões de cozinha) | Protocolo ICMS 156/2026 (Despacho 57) |
 | **28/02/2027** | Prazo para corrigir as inconsistências comunicadas pela administração tributária e permanecer no programa de conformidade (PNCT); era 31/12/2026 | AC 28, art. 2º; AC 5, art. 2º, § 1º, III |
+| **28/02/2027** | Saldo a recuperar de CBS/IBS existente nesta data é desconsiderado e não é ressarcido; era 31/12/2026 | AC 30, art. 7º; RCBS art. 465; RIBS art. 466 |
 
 ### 2023 a 2025: preparação
 
@@ -111,7 +111,7 @@ Prazos dos documentos fiscais, com página, rejeição e se atingem o varejo: [c
 |---|---|---|
 | 01/01 (01/03 pela decisão do STF) | Cobrança da CBS; extinção de PIS/Cofins; IPI zero; cashback da CBS | EC (ADCT arts. 126–127); EC143; LC |
 | 01/01 | Obrigatórios: NFS-e (demais casos), NFGas, NFAg, Duimp, NF-e de combustíveis monofásicos, eventos transacionais da DeRE | AC 7 |
-| 01/01 | CNPJ e documento fiscal para pessoa física contribuinte e produtor rural PF | RCBS arts. 105, 115; CGIBS 13 |
+| 01/01 | CNPJ para produtor rural PF; documento fiscal para pessoa física contribuinte e produtor rural PF | RCBS arts. 105, 115; CGIBS 13 |
 | 01/01 | Simples: novos anexos com CBS/IBS. MEI: limite de R$ 110 mil e até 2 empregados | CGSN 190 e 198; LC 123; LC 238 |
 | 01/01 | Split payment previsto a partir de 2027; tolerância de 1% de desconformidade nos primeiros 24 meses | LC art. 471-D |
 | **01/01** | **NF-e: perda de estoque, recusa na entrega e redução de valor só pelos procedimentos do Ajuste Sinief 49/2025** | Ajuste 49/2025, cl. 5ª-A |
@@ -131,6 +131,7 @@ Prazos dos documentos fiscais, com página, rejeição e se atingem o varejo: [c
 | 01/02 | Novos valores do ICMS monofásico de combustíveis | Conv. ICMS 127 e 128/2026 |
 | **02/02 (01/03 pela decisão do STF)** | **Imposto Seletivo passa a produzir efeitos (NF-e e NFC-e: campos em teste desde 25/01)** | Lei 15.588 art. 40, III; NT 2026.013 |
 | 15/02 | DeRE: 1ª entrega dos eventos D-1121 e D-2102 | AC 7 |
+| 01/03 | CNPJ para pessoa física contribuinte ou responsável tributária (era 01/01) | AC 30, art. 6º; RCBS art. 105, § 4º-A, I; RIBS art. 617, IV |
 | 01/03 | Obrigatórios: NFS-e de plataformas digitais e subitens 1.03/1.05/1.09/16.01, NFS-e de bens imateriais, condomínio, locação, cessão e arrendamento, BP-e aéreo e metropolitano, NF-e ABI, todos os documentos do Simples sem regime regular | AC 7 e 27 |
 | 01/03 | NF-e e NFC-e: só as alíquotas de 2027; regras da CBS na tributação monofásica (UB95a-20 e UB100-10) em produção | NT 2025.002 v1.62 |
 | 01/03 | CT-e: preço final do serviço (campos novos) em produção; fim das alíquotas de 2026 e do vTotDFe sem IBS e CBS, aceitos até 28/02 | NT CT-e 2027.001 |
@@ -198,7 +199,7 @@ Fontes: ADCT art. 128; EC arts. 12 e 13; LC art. 233. Valores dos fundos corrigi
 
 ### Pontos em aberto
 
-- **Adiamento para 01/03/2027:** falta o julgamento no Plenário presencial do STF. O comunicado de 24/12 não é norma e promete os ajustes "nos próximos dias". Os Atos Conjuntos 28 e 29, de 29/12, trataram do programa de conformidade e das alíquotas de 2027. Seguem sem ato, e em aberto, o Ato Conjunto 15, o estoque de abertura de 31/12 e a IN RFB 2.356. Nas notas técnicas, a da NF-e e da NFC-e (2025.002 v1.62) e a do CT-e (2027.001) já tratam de janeiro e fevereiro. Uma dúvida fica na NF-e: a nota diz que o IBS e a CBS não compõem o valor a pagar até 28/02, mas a regra do valor do item (VB01-10, ainda sem data para valer) só dispensa a soma em 2025 e 2026. Como a regra ainda não está em produção, ela não rejeita nota hoje.
+- **Adiamento para 01/03/2027:** falta o julgamento no Plenário presencial do STF. O comunicado de 24/12 não é norma e promete os ajustes "nos próximos dias". Os Atos Conjuntos 28 e 29, de 29/12, trataram do programa de conformidade e das alíquotas de 2027. O Ato Conjunto 30, de 30/12, mudou as datas dos Atos Conjuntos 11, 21, 22 e 23, do saldo a recuperar e do CNPJ da pessoa física contribuinte. Seguem sem ato, e em aberto, o Ato Conjunto 15, o estoque de abertura de 31/12 e a IN RFB 2.356. Nas notas técnicas, a da NF-e e da NFC-e (2025.002 v1.62) e a do CT-e (2027.001) já tratam de janeiro e fevereiro. Uma dúvida fica na NF-e: a nota diz que o IBS e a CBS não compõem o valor a pagar até 28/02, mas a regra do valor do item (VB01-10, ainda sem data para valer) só dispensa a soma em 2025 e 2026. Como a regra ainda não está em produção, ela não rejeita nota hoje.
 - **MP 1.399/2026:** a Lei 15.588 trata do mesmo Imposto Seletivo; não há no texto revogação nem conversão expressa da MP, que segue em tramitação, com prazo até 12/02/2027.
 - **LC 214 compilada:** em 22/12/2026, o próprio Planalto ainda não tinha incorporado a LC 242. Leia junto o art. 3º dela, que muda os arts. 10-A, 12, 80, 170, 170-A, 283, 284 e 287.
 - **Constituição compilada:** a EC 143 foi aplicada só na parte tributária; o arquivo indica os demais artigos alterados.
@@ -235,14 +236,14 @@ Regulamento da CBS (Decreto 12.955/2026) e decretos alteradores, Regulamento do 
 | www.planalto.gov.br | 2 | [link](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1399.htm) |
 | www.cgibs.gov.br | 1 | [link](https://www.cgibs.gov.br/upload/arquivos/202604/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf) |
 
-### 03_COMITE_GESTOR_DO_IBS (84 arquivos)
+### 03_COMITE_GESTOR_DO_IBS (92 arquivos)
 
 Resoluções, portarias, atos conjuntos e atos técnicos conjuntos do Comitê Gestor do IBS (com a Receita Federal)
 
 | Origem | Arquivos | Exemplo |
 |---|---:|---|
 | www.cgibs.gov.br | 55 | [link](https://www.cgibs.gov.br/upload/arquivos/202611/23114620-portaria-cgibs-n-13-2026.pdf) |
-| normasinternet2.receita.fazenda.gov.br | 28 | [link](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153091/visao/original) |
+| normasinternet2.receita.fazenda.gov.br | 36 | [link](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153091/visao/original) |
 | www.sefaz.ba.gov.br | 1 | [link](https://www.sefaz.ba.gov.br/docs/prt/resolucao_no_01_2025_gce_pcg_ibs_11.pdf) |
 
 ### 04_RECEITA_FEDERAL_FAZENDA_E_TESOURO_NA_REFORMA (94 arquivos)
@@ -324,7 +325,7 @@ Leis complementares do ICMS e do ISS, Decreto-Lei 406/1968 e resoluções do Sen
 | normas.leg.br | 12 | [link](https://normas.leg.br/?urn=urn:lex:br:federal:lei.complementar:1990-01-11;63) |
 | www2.camara.leg.br | 5 | [link](https://www2.camara.leg.br/legin/fed/ressen/1996/resolucao-95-13-dezembro-1996-394989-publicacaooriginal-1-pl.html) |
 
-### 11_ESTADOS_E_MUNICIPIOS (1578 arquivos)
+### 11_ESTADOS_E_MUNICIPIOS (1580 arquivos)
 
 Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual de base (lei do ICMS, RICMS e anexos, ITCMD, IPVA, processo administrativo); em 02_NORMAS_ESTADUAIS_DA_REFORMA, as normas estaduais da reforma; em 03_CAPITAL_<NOME>, a legislação municipal de base (código tributário, ISS, IPTU, ITBI) e as normas da reforma da capital. Regulamento em muitos arquivos fica em subpasta própria, na ordem do regulamento, com 00_INDICE.md
 
@@ -393,7 +394,7 @@ Por UF: em 01_LEGISLACAO_ESTADUAL_DE_BASE, a legislação tributária estadual d
 | www.sinj.df.gov.br | 7 | [link](https://www.sinj.df.gov.br/sinj/Diario/f9e8f12c-41e2-3963-943a-1618b28b8d80/DODF%20221%2024-11-2025%20INTEGRA.pdf) |
 | diario.imprensaoficial.al.gov.br | 30 | [link](https://diario.imprensaoficial.al.gov.br/apinova/api/editions/viewPdf/52030) |
 | dool.egba.ba.gov.br | 1 | [link](https://dool.egba.ba.gov.br/apifront/portal/edicoes/publicacoes_ver_conteudo/1376178) |
-| doe.sp.gov.br | 3 | [link](https://doe.sp.gov.br/executivo/decretos/decreto-n-71117-de-18-de-dezembro-de-2026-202612181182022373412) |
+| doe.sp.gov.br | 5 | [link](https://doe.sp.gov.br/executivo/decretos/decreto-n-71117-de-18-de-dezembro-de-2026-202612181182022373412) |
 | www.ioepa.com.br | 1 | [link](https://www.ioepa.com.br/pages/2026/2026.12.28.DOE.pdf) |
 | diof.ro.gov.br | 2 | [link](https://diof.ro.gov.br/data/uploads/2026/11/DOE-25-11-2026.pdf) |
 | www.sefanet.pr.gov.br | 2 | [link](https://www.sefanet.pr.gov.br/dados/SEFADOCUMENTOS/116202602026.pdf) |
@@ -565,7 +566,7 @@ Em 27/12/2026 as 194 leis e decretos do acervo que têm página no Planalto fora
 
 ## Pendências conhecidas
 
-- 2512 de 3028 `.md` com URL têm original; faltam 516 (ver `status` no índice).
+- 2525 de 3041 `.md` com URL têm original; faltam 516 (ver `status` no índice).
 - Os `.md` ainda não foram comparados com o texto dos originais, e nem todas as páginas HTML baixadas foram conferidas.
 - Fora do acervo: anexos em PDF das INs RFB 1.234, 1.500, 1.585, 1.700, 2.161 e 2.345 e da Portaria MF 3.709; as regras do Ceará (Decreto 36.368/2024) sobre transferência entre lojas da mesma empresa, porque em 27/12/2026 o Diário Oficial do Ceará recusou o acesso; Portaria CGIBS 15/2026, que só nomeia a Comissão de Ética; LC 240/2026; Portarias RFB 555/2025 e 715/2026; Portaria CGSN 59/2026; Resolução GSEFAZ 9/2025 do Amazonas (o site não respondeu em 26/12/2026); 133 dos 141 anexos do RICMS do Maranhão; o texto do RICMS da Bahia até 31/12/2020, com as notas das alterações mais antigas ([PDF oficial](http://mbusca.sefaz.ba.gov.br/DITRI/normas_complementares/decretos/decreto_2012_13780_ricms_texto.pdf)); a Resolução SEFAZ-RJ 720/2014 consolidada, em página com captcha; Guia Prático da EFD 3.2.5.
 - O site de normas da Receita abre por programa em `https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/<número interno>/visao/original` (ou `/vigente`), e os anexos em `.../ato/<número interno>/anexo/<idArquivoBinario>`, número que vem na resposta da visão. O número interno não é o do ato. O DOU (in.gov.br) redireciona o acesso automático.
